@@ -1,16 +1,24 @@
-## Hi there 👋
+# Hi all, I'm SarahCookX 🔐
 
-<!--
-**SarahCookX/SarahCookX** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Embedded systems developer · learning Hebrew
 
-Here are some ideas to get you started:
+### Who am I
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🎯 Interested in testing and distributed systems
+- 🔭 Currently building a tiny web service
+
+### Spoken languages
+
+- Speaks Norwegian & Catalan
+
+### Off the clock
+
+- ⚡ I have rewritten this README more than once.
+
+### Things I'm into
+
+- testing
+- distributed systems
+- developer tooling
+
+_Thanks for stopping by!_
